@@ -1,0 +1,24 @@
+feature,mean_abs_shap,direction
+domain_age_days,0.9878648039562488,High Risk
+domain_length,0.9196423628754127,High Risk
+has_issn,0.7357427771970921,High Risk
+is_https,0.7090584200826289,High Risk
+mentions_doaj,0.6086521550556313,High Risk
+mentions_peer_review,0.16930012842106368,Safe
+suspicious_phrase_count,0.07649302209693921,Safe
+legitimacy_phrase_count,0.07250003510909407,Safe
+has_free_email,0.06469119192412931,Safe
+word_count,0.03182566175654957,High Risk
+mentions_scopus,0.02811112244000178,High Risk
+has_hyphens_in_domain,0.024375545489247363,High Risk
+text_length,0.011185336668364371,High Risk
+mentions_usd,0.003514911272086593,Safe
+has_whois,0.001917015161240939,High Risk
+email_count,0.001818971576067918,Safe
+fake_index_claim_count,0.0010836805369796795,Safe
+has_rapid_pub,0.0003960967453751843,Safe
+mentions_wos,0.0003593770657738854,Safe
+has_digits_in_domain,0.0,?
+has_guarantee,0.0,?
+mentions_apc,0.0,?
+mentions_ethics,0.0,?

@@ -1,0 +1,89 @@
+journal_name,url,true_label,predicted,predicted_prob,correct,domain_age_years,is_https,has_issn,mentions_doaj,mentions_scopus,suspicious_phrase_count,fake_index_claim_count,legitimacy_phrase_count,word_count
+Institute of Strategic and International Studies,http://www.isisworld.org/,High Risk,High Risk,0.801,True,0.0,1,0,0,0,0,1,0,1477
+Collective Journals,https://rscope.org/journals,High Risk,High Risk,0.932,True,2.4,1,0,0,0,0,0,4,572
+Everant,http://everant.in/,High Risk,High Risk,0.977,True,,1,1,0,0,0,0,10,614
+MacroWorld,http://www.macroworldpub.com/,High Risk,High Risk,0.981,True,,1,0,0,0,0,0,0,612
+Journal of Educational and Behavioral Statistics,http://www.sagepub.com/journals/Journal201853/title,Safe,Safe,0.38,True,37.1,1,1,0,0,0,0,0,56
+Annals of Economics and Statistics,https://annals.ensae.fr,Safe,Safe,0.154,True,,1,1,0,0,0,0,2,157
+International Journal on Semantic Web and Information System,http://www.igi-global.com/journal/international-journal-semantic-web-information,Safe,Safe,0.239,True,19.0,1,1,0,0,0,0,0,215
+Arabian Journal of Mathematics,https://link.springer.com/journal/40065,Safe,Safe,0.016,True,29.1,1,1,0,1,0,0,3,638
+Proceedings of the Institution of Mechanical Engineers Part ,http://www.sagepub.com/journals/Journal202016,Safe,Safe,0.226,True,37.1,1,1,0,0,0,0,0,950
+Journal of Intelligent Information Systems,https://www.springer.com/journal/10844,Safe,Safe,0.01,True,29.1,1,1,0,1,0,0,2,692
+Journal of the Chemical Society C Organic,http://pubs.rsc.org/en/journals?key=title&value=archive,Safe,Safe,0.402,True,,1,1,0,0,0,0,1,1215
+Journal of Environmental Health Science and Engineering,https://link.springer.com/journal/40201,Safe,Safe,0.004,True,29.1,1,1,1,1,0,0,2,657
+Polymer Chemistry,http://www.rsc.org/journals-books-databases/about-journals/polymer-chemistry/,Safe,Safe,0.103,True,33.0,1,1,0,0,0,0,7,1383
+Annals of Mathematics and Artificial Intelligence,https://www.springer.com/journal/10472/submission-guidelines,Safe,Safe,0.01,True,29.1,1,1,0,0,0,0,3,1478
+Proceedings of the Institution of Mechanical Engineers Part ,https://us.sagepub.com/en-us/nam/journal/proceedings-institution-mechanical-engi,Safe,Safe,0.38,True,37.1,1,1,0,0,0,0,0,56
+Science China Mathematics,https://www.springer.com/journal/11425,Safe,Safe,0.018,True,29.1,1,1,0,1,0,0,2,589
+Topics in Current Chemistry,https://www.springer.com/journal/41061,Safe,Safe,0.048,True,29.1,1,1,0,1,0,0,3,659
+International Journal of Advanced Research in Computer Scien,http://www.ijarcs.info,Safe,High Risk,0.984,False,16.2,0,1,0,0,0,0,2,684
+Computer Science and Application,http://www.hanspub.org/journal/csa,Safe,High Risk,0.806,False,15.3,0,1,0,0,0,0,0,17
+Indian Journal of Pure and Applied Mathematics,https://link.springer.com/journal/13226,Safe,Safe,0.23,True,29.1,1,1,0,1,0,0,2,577
+Statistics in Transition New Series,https://www.exeley.com/journal/statistics_in_transition,Safe,High Risk,0.726,False,,1,1,0,0,0,0,0,33
+Chemistry and Technology of Fuels and Oils,https://www.springer.com/journal/10553,Safe,Safe,0.007,True,29.1,1,1,0,1,0,0,3,596
+Proceedings of the Institution of Mechanical Engineers Part ,https://us.sagepub.com/en-us/nam/journal/proceedings-institution-mechanical-engi,Safe,Safe,0.38,True,37.1,1,1,0,0,0,0,0,56
+Bulletin of the Lebedev Physics Institute,http://www.allertonpress.com/,Safe,Safe,0.174,True,26.2,0,1,0,0,0,0,4,481
+Radiological Physics and Technology,https://www.springer.com/journal/12194,Safe,Safe,0.03,True,29.1,1,1,0,1,0,0,2,826
+Engineering Technology & Applied Science Research,http://www.etasr.com/index.php/ETASR,Safe,High Risk,0.616,False,15.4,1,1,1,1,1,0,2,951
+Requirements Engineering,https://www.springer.com/journal/766,Safe,Safe,0.005,True,29.1,1,1,0,1,0,0,2,672
+Automated Software Engineering,https://link.springer.com/journal/10515,Safe,Safe,0.025,True,29.1,1,1,0,1,0,0,2,770
+Journal of Vibration Engineering & Technologies,https://www.springer.com/journal/42417,Safe,Safe,0.029,True,29.1,1,1,0,1,1,0,2,667
+Journal of Bionic Engineering,https://link.springer.com/journal/42235,Safe,Safe,0.023,True,29.1,1,1,0,1,0,0,2,758
+Foundations of Chemistry,https://www.springer.com/journal/10698,Safe,Safe,0.024,True,29.1,1,1,0,0,0,0,5,737
+Journal of Physics Conference Series,https://iopscience.iop.org/journal/1742-6596,Safe,Safe,0.012,True,11.8,1,1,0,0,0,0,0,55
+Arabian Journal for Science and Engineering,https://www.springer.com/journal/13369,Safe,Safe,0.012,True,29.1,1,1,0,1,0,0,4,746
+Journal of Building Physics,http://www.sagepub.com/journals/Journal201633/title,Safe,Safe,0.38,True,37.1,1,1,0,0,0,0,0,56
+International Journal of Chemical Reactor Engineering,http://www.degruyter.com/view/j/ijcre,Safe,Safe,0.039,True,,1,1,0,0,0,0,4,1416
+Communications in Mathematics and Applications,http://www.rgnpublications.com/cma,Safe,Safe,0.02,True,19.7,1,1,0,0,0,0,0,14
+Organic Chemistry Frontiers,http://pubs.rsc.org/en/journals/journalissues/qo#!recentarticles&all,Safe,High Risk,0.58,False,,1,1,0,0,0,0,5,452
+American journal of biochemistry & biotechnology/American jo,http://www.scipub.us,Safe,Safe,0.34,True,1.8,1,1,0,0,0,0,0,467
+Canadian Journal of Mathematics,http://www.cms.math.ca/cjm/,Safe,Safe,0.229,True,,1,1,0,0,0,0,6,1084
+Communications in Mathematical Physics,http://www.springer.com/journal/220/,Safe,Safe,0.026,True,29.1,1,1,0,1,0,0,2,592
+Bulletin of Engineering Geology and the Environment,http://www.springer.com/journal/10064,Safe,Safe,0.01,True,29.1,1,1,0,1,0,0,2,740
+Journal of Physics G Nuclear and Particle Physics,http://iopscience.org/jphysg,Safe,Safe,0.013,True,11.8,1,1,0,0,0,0,0,55
+Reports on Mathematical Physics,http://www.elsevier.com/wps/find/journaldescription.cws_home/416/description,Safe,Safe,0.194,True,33.0,1,1,0,0,0,0,2,422
+Tissue Engineering and Regenerative Medicine,https://www.springer.com/journal/13770,Safe,Safe,0.034,True,29.1,1,1,0,1,0,0,2,716
+Advances in Applied Mathematics and Mechanics,http://journals.cambridge.org/ZYG,Safe,Safe,0.024,True,28.2,1,1,0,0,1,0,1,851
+Nature Chemistry,http://www.nature.com/nchem,Safe,Safe,0.027,True,31.9,1,1,0,0,0,0,0,1391
+Frontiers of Mechanical Engineering,https://www.springer.com/journal/11465,Safe,Safe,0.026,True,29.1,1,1,0,1,0,0,2,701
+BRAIN BROAD RESEARCH IN ARTIFICIAL INTELLIGENCE AND NEUROSCI,http://brain.edusoft.ro,Safe,Safe,0.114,True,,1,1,0,0,0,1,3,1015
+Engineering Research Express,https://iopscience.iop.org/journal/2631-8695,Safe,Safe,0.011,True,11.8,1,1,0,0,0,0,0,55
+ESAIM Control Optimisation and Calculus of Variations,http://www.esaim-cocv.org/,Safe,Safe,0.264,True,,1,1,0,0,0,0,2,1222
+KY Publications,http://www.kypublications.com/,High Risk,High Risk,0.908,True,14.1,0,1,0,0,3,3,4,721
+Interscience Open Access Journals,http://www.interscience.in/,High Risk,High Risk,0.99,True,,0,0,0,0,0,0,1,1337
+Informing Science Institute,https://www.informingscience.org/,High Risk,High Risk,0.596,True,,1,0,0,0,0,1,0,457
+World Science Research Journals,http://www.wsrjournals.org/,High Risk,High Risk,0.991,True,,1,0,0,0,0,0,0,341
+Bonfring,http://www.bonfring.org/,High Risk,High Risk,0.996,True,,0,0,0,0,0,0,1,206
+Sci-Afric Publishers,http://www.sci-africpublishers.org/,High Risk,High Risk,0.572,True,,1,0,0,0,0,0,0,1442
+"Research, Science, and Technology Publishers",http://rstpublishers.com/,High Risk,High Risk,0.958,True,,1,0,0,0,0,0,0,245
+Darshan Publishers,http://darshanpublishers.com/index.html,High Risk,High Risk,0.974,True,,1,0,0,0,1,0,4,491
+World Academy of Research in Science and Engineering,http://warse.org/,High Risk,High Risk,0.996,True,,0,0,0,0,0,0,0,665
+BioPublisher,http://biopublisher.ca/,High Risk,High Risk,0.92,True,,1,0,0,0,0,0,0,955
+Academic Research Publishing Group,http://arpgweb.com/index.php,High Risk,High Risk,0.993,True,,1,1,0,0,0,0,12,457
+Paper Publications,http://www.paperpublications.org/,High Risk,High Risk,0.94,True,,1,0,0,0,0,0,7,678
+"The International Academy, Research and Industry Association",http://www.iaria.org/,High Risk,High Risk,0.903,True,,0,1,0,0,0,0,0,867
+MuK Publications & Distributions,http://www.mukpublications.com/,High Risk,High Risk,0.832,True,,1,1,0,1,0,0,2,227
+SciTech Central Inc.,http://www.scitcentral.com/,High Risk,High Risk,0.926,True,,0,1,0,0,0,0,9,1502
+Prime Scholars,https://www.primescholars.com/,High Risk,High Risk,0.96,True,,1,0,0,0,0,0,4,493
+Orbit Research and Development,http://www.orbitjournals.com/index.php,High Risk,High Risk,0.864,True,,1,0,0,0,0,0,0,836
+International Journal of Scientific Research,http://worldwidejournals.com/ijsr/,High Risk,High Risk,0.978,True,10.8,1,0,0,0,0,1,12,1277
+nhsJournal,http://nhsjournals.org/,High Risk,High Risk,0.967,True,,0,0,0,0,0,0,0,829
+"TSNS “Interaktiv plus”, LLC",https://interactive-plus.ru/en,High Risk,Safe,0.084,False,,1,0,0,0,0,0,0,1160
+Webcrawler Journals,http://webcrawlerjournals.org/,High Risk,High Risk,0.923,True,,0,0,0,0,0,0,0,1076
+Neuropsychiatry (London),https://www.jneuropsychiatry.org/,High Risk,High Risk,0.761,True,,1,1,0,1,0,1,5,911
+Knowledge Insights,http://knowledge-insights.org/,High Risk,High Risk,0.756,True,,1,0,0,0,0,0,2,1361
+"OAE Publishing, Inc. (OAE)",http://oaepublish.com/,High Risk,High Risk,0.627,True,,1,0,0,0,0,0,4,1250
+Noble Academic Publisher,http://napublisher.org/,High Risk,High Risk,0.716,True,,1,1,0,0,0,0,10,1252
+Enriched Science Publication,http://www.printjournals.com/,High Risk,High Risk,0.975,True,,1,0,0,0,0,0,0,826
+Natural Sciences Publishing Corporation,http://www.naturalspublishing.com/index.asp,High Risk,High Risk,0.506,True,,1,1,0,0,4,0,11,1373
+Scientific Open Access Journals,http://www.scientificoajournals.org/index.php,High Risk,High Risk,0.903,True,,1,0,0,0,0,0,0,130
+Academia Scholarly Journals,http://www.academiascholarlyjournal.org/,High Risk,High Risk,0.96,True,,0,0,0,0,0,0,0,139
+Scientific Literature,http://www.scientificliterature.org/,High Risk,High Risk,0.947,True,,1,0,0,0,0,0,3,258
+BluePen Journals,http://www.bluepenjournals.org/,High Risk,High Risk,0.922,True,,1,0,0,0,0,0,0,587
+World Journals of Academic Advances,http://www.wjoaa.org/,High Risk,High Risk,0.996,True,,1,0,0,0,0,0,0,449
+Wesley & Eber Publishing,http://weberpub.org/,High Risk,High Risk,0.985,True,,1,0,0,0,0,0,0,2208
+Maryland Institute of Research,http://miredu.org/,High Risk,High Risk,0.939,True,,0,0,0,0,0,0,0,700
+Indian Journal of Medical Research and Pharmaceutical Scienc,http://www.ijmrps.com/,High Risk,High Risk,0.989,True,,0,1,0,0,0,1,2,382
+Look Academic Publishers,http://lookacademy.nl/,High Risk,High Risk,0.987,True,,0,0,0,0,0,0,0,232
+Southern Cross Publishing Group,http://www.sciencej.com/submit.html,High Risk,High Risk,0.922,True,,1,0,0,0,0,0,0,2200
+Open Access Journals,http://www.openaccessjournals.com/,High Risk,High Risk,0.768,True,,1,1,0,0,0,0,0,581

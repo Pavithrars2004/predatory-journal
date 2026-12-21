@@ -1,0 +1,20 @@
+{
+  "llm_baseline_full": {
+    "f1": 0.9010989010989011,
+    "accuracy": 0.8977272727272727,
+    "n": 88,
+    "correctly_classified": 79
+  },
+  "llm_strip_red_from_risky": {
+    "n": 41,
+    "accuracy_retained": 1.0
+  },
+  "llm_inject_green_to_risky": {
+    "n": 41,
+    "accuracy_retained": 0.2682926829268293
+  },
+  "llm_strip_safe_markers": {
+    "n": 38,
+    "accuracy_retained": 1.0
+  }
+}

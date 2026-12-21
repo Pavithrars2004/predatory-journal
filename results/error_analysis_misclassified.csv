@@ -1,0 +1,7 @@
+journal_name,url,true_label,predicted,predicted_prob,correct,domain_age_years,is_https,has_issn,mentions_doaj,mentions_scopus,suspicious_phrase_count,fake_index_claim_count,legitimacy_phrase_count,word_count
+International Journal of Advanced Research in Computer Scien,http://www.ijarcs.info,Safe,High Risk,0.984,False,16.2,0,1,0,0,0,0,2,684
+Computer Science and Application,http://www.hanspub.org/journal/csa,Safe,High Risk,0.806,False,15.3,0,1,0,0,0,0,0,17
+Statistics in Transition New Series,https://www.exeley.com/journal/statistics_in_transition,Safe,High Risk,0.726,False,,1,1,0,0,0,0,0,33
+Engineering Technology & Applied Science Research,http://www.etasr.com/index.php/ETASR,Safe,High Risk,0.616,False,15.4,1,1,1,1,1,0,2,951
+Organic Chemistry Frontiers,http://pubs.rsc.org/en/journals/journalissues/qo#!recentarticles&all,Safe,High Risk,0.58,False,,1,1,0,0,0,0,5,452
+"TSNS “Interaktiv plus”, LLC",https://interactive-plus.ru/en,High Risk,Safe,0.084,False,,1,0,0,0,0,0,0,1160

@@ -1,0 +1,61 @@
+{
+  "n_journals": 100,
+  "specialised_f1": 0.8936170212765957,
+  "llm_f1": 0.9494949494949495,
+  "routing_results": [
+    {
+      "uncertain_lo": 0.25,
+      "uncertain_hi": 0.75,
+      "pct_routed_to_llm": 6.0,
+      "hybrid_f1": 0.8913043478260869,
+      "hybrid_accuracy": 0.9,
+      "hybrid_precision": 0.9761904761904762,
+      "hybrid_recall": 0.82
+    },
+    {
+      "uncertain_lo": 0.3,
+      "uncertain_hi": 0.7,
+      "pct_routed_to_llm": 3.0,
+      "hybrid_f1": 0.8913043478260869,
+      "hybrid_accuracy": 0.9,
+      "hybrid_precision": 0.9761904761904762,
+      "hybrid_recall": 0.82
+    },
+    {
+      "uncertain_lo": 0.35,
+      "uncertain_hi": 0.65,
+      "pct_routed_to_llm": 0.0,
+      "hybrid_f1": 0.8936170212765957,
+      "hybrid_accuracy": 0.9,
+      "hybrid_precision": 0.9545454545454546,
+      "hybrid_recall": 0.84
+    },
+    {
+      "uncertain_lo": 0.4,
+      "uncertain_hi": 0.6,
+      "pct_routed_to_llm": 0.0,
+      "hybrid_f1": 0.8936170212765957,
+      "hybrid_accuracy": 0.9,
+      "hybrid_precision": 0.9545454545454546,
+      "hybrid_recall": 0.84
+    },
+    {
+      "uncertain_lo": 0.45,
+      "uncertain_hi": 0.55,
+      "pct_routed_to_llm": 0.0,
+      "hybrid_f1": 0.8936170212765957,
+      "hybrid_accuracy": 0.9,
+      "hybrid_precision": 0.9545454545454546,
+      "hybrid_recall": 0.84
+    }
+  ],
+  "best_config": {
+    "uncertain_lo": 0.35,
+    "uncertain_hi": 0.65,
+    "pct_routed_to_llm": 0.0,
+    "hybrid_f1": 0.8936170212765957,
+    "hybrid_accuracy": 0.9,
+    "hybrid_precision": 0.9545454545454546,
+    "hybrid_recall": 0.84
+  }
+}

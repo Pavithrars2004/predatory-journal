@@ -1,0 +1,101 @@
+url_norm,label,y,llm_pred,llm_prob,llm_reason
+fundace.org.br/revistaracef/index.php/racef/index,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+frontiersin.org/cellular-neuroscience,Safe,0,0,0.010000000000000009,PREDICTION: SAFE | CONFIDENCE: 0.99
+rbi.abin.gov.br/rbi,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+gup.ugal.ro/ugaljournals/index.php/awet/about,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+journal.cybrarians.info/index.php/cj,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+link.springer.com/journal/44372,Safe,0,0,0.010000000000000009,PREDICTION: SAFE | CONFIDENCE: 0.99
+istgeorelint.uoradea.ro/reviste/anale/anale.htm,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+dergipark.org.tr/tr/pub/tutad,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+journals.ue.wroc.pl/eada,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+jbt.sljol.info,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+journal.foundae.com/index.php/jasme/index,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+sociedadcientifica.org.py/ojs/index.php/rscpy,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+dergipark.org.tr/en/pub/ijtcmr,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+scholarlycommons.baptisthealth.net/nhsrj,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+athensjournals.gr/ajbe,Safe,0,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+phytopatholres.biomedcentral.com,Safe,0,0,0.010000000000000009,PREDICTION: SAFE | CONFIDENCE: 0.99
+journals.openedition.org/eastafrica,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+keaipublishing.com/en/journals/journal-of-pipeline-science-and-engineering,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+journals.openedition.org/cchyp,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+ems.press/journals/jfg,Safe,0,0,0.010000000000000009,PREDICTION: SAFE | CONFIDENCE: 0.99
+frontiersin.org/journals/carbon,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+electroinf.uoradea.ro/index.php/jeee.html,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+journal.ilpnetwork.org,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+periodicos.ufpe.br/revistas/cbr,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+pp.bme.hu/ch,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+georeview.ro,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+biomedcentral.com/bmcmicrobiol,Safe,0,0,0.010000000000000009,PREDICTION: SAFE | CONFIDENCE: 0.99
+djes.info/index.php/djes/index,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+keaipublishing.com/en/journals/advanced-membranes,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+gatesopenresearch.org,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+periodicos.udesc.br/index.php/percursos/index,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+namikkemalmedj.com,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+dhlgzkb.paperonce.org/en/#,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+journals.openedition.org/alhim,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+portalrcs.hcitajuba.org.br/index.php/rcsfmit_zero,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+tjo.org.tw/tjo,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+jftonline.org,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+journal.info.unlp.edu.ar,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+apjcc.waocp.com,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+ami.info.umfcluj.ro/index.php/ami,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+ijeresm.com,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+jurnalbhumi.stpn.ac.id/index.php/jb,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+sobremexico-revista.ibero.mx/index.php/revista_sobre_mexico,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+czasopisma.ukw.edu.pl/index.php/szp/index,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+revistas.upch.edu.pe/index.php/stv,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+eurosurveillance.org,Safe,0,0,0.010000000000000009,PREDICTION: SAFE | CONFIDENCE: 0.99
+journal.mostwiedzy.pl/taskquarterly/index,Safe,0,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+journals.ysu.am/index.php/j-pol-sci,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+ceil-conicet.gov.ar/ojs/index.php/lat/index,Safe,0,0,0.09999999999999998,PREDICTION: SAFE | CONFIDENCE: 0.9
+periodicals.karazin.ua/pnmp/index,Safe,0,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+ijirssc.in/site,High Risk,1,1,0.9,PREDICTION: HIGH_RISK | CONFIDENCE: 0.9
+tojned.net,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+eduved.org,High Risk,1,1,1.0,PREDICTION: HIGH_RISK | CONFIDENCE: 1.0
+jalhss.com/index.php/jalhss,High Risk,1,1,0.7,PREDICTION: HIGH_RISK | CONFIDENCE: 0.7
+astesj.com,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+wwjmrd.com,High Risk,1,1,0.9,PREDICTION: HIGH_RISK | CONFIDENCE: 0.9
+irjcs.com,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+ijream.org,High Risk,1,1,0.9,PREDICTION: HIGH_RISK | CONFIDENCE: 0.9
+eu-jer.com,High Risk,1,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+ijaent.org,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+ijcttjournal.org,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+bjmhr.com/index.php,High Risk,1,1,0.9,PREDICTION: HIGH_RISK | CONFIDENCE: 0.9
+ijedr.org/index.php,High Risk,1,1,0.9,PREDICTION: HIGH_RISK | CONFIDENCE: 0.9
+ijettjournal.org,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+tpcj.org,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+sites.google.com/site/ijcsis,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+wjpsonline.org,High Risk,1,1,1.0,PREDICTION: HIGH_RISK | CONFIDENCE: 1
+ajbmr.com/index.php,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+environmentaljournals.org,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+ijrap.net,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+jnanoworld.com/index.php,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+information-iii.org,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+homesciencejournal.com/board.html,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+iieng.org/journals.php,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+dipterajournal.com,High Risk,1,1,0.9,PREDICTION: HIGH_RISK | CONFIDENCE: 0.9
+ijlms.in,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+science-research.com,High Risk,1,1,0.9,PREDICTION: HIGH_RISK | CONFIDENCE: 0.9
+ejovoc.org/default.aspx,High Risk,1,1,0.99,PREDICTION: HIGH_RISK | CONFIDENCE: 0.99
+rjpbcs.com/index.html,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+thesai.org,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+ijmess.com/index.php,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+ijnonline.com,High Risk,1,1,1.0,PREDICTION: HIGH_RISK | CONFIDENCE: 1.0
+worldjournalofscience.com,High Risk,1,1,1.0,PREDICTION: HIGH_RISK | CONFIDENCE: 1.0
+recentscientific.com,High Risk,1,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+internalmedicinereview.org/index.php/imr,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+ijitee.org,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+isijournal.info/journals/index.php/isij,High Risk,1,1,0.9,PREDICTION: HIGH_RISK | CONFIDENCE: 0.9
+ijrest.net,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+european-science.com/eojnss/index,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+ijecbs.com,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+openaccessojs.com/jbreview,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+abmsj.co.uk/index.htm,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+intjls.com,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+ijrcog.org,High Risk,1,0,0.19999999999999996,PREDICTION: SAFE | CONFIDENCE: 0.8
+jermm.com/index.php,High Risk,1,1,1.0,PREDICTION: HIGH_RISK | CONFIDENCE: 1.0
+ijcset.net,High Risk,1,1,0.8,PREDICTION: HIGH_RISK | CONFIDENCE: 0.8
+jaabc.com/journal.htm,High Risk,1,1,0.99,PREDICTION: HIGH_RISK | CONFIDENCE: 0.99
+journalsih.com/index.html,High Risk,1,1,0.99,PREDICTION: HIGH_RISK | CONFIDENCE: 0.99
+jaabc.com/brc.html,High Risk,1,1,0.99,PREDICTION: HIGH_RISK | CONFIDENCE: 0.99
+ijair.org,High Risk,1,1,0.9,PREDICTION: HIGH_RISK | CONFIDENCE: 0.9

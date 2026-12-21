@@ -1,0 +1,36 @@
+# Core
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.11
+
+# Gradient boosting
+lightgbm>=4.0
+xgboost>=2.0
+catboost>=1.2
+
+# Deep learning / BERT
+torch>=2.1
+transformers>=4.35
+accelerate>=0.25
+
+# Explainability
+shap>=0.44
+
+# Web scraping
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=4.9
+tldextract>=5.1
+
+# WHOIS / RDAP
+python-whois>=0.8
+
+# LLM baseline
+groq>=0.4
+
+# Utilities
+tqdm>=4.66
+openpyxl>=3.1
+matplotlib>=3.8
+seaborn>=0.13
