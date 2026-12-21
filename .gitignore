@@ -5,5 +5,4 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 *.pkl
-data/raw/
 .DS_Store
