@@ -1,6 +1,6 @@
-# Predatory Journal Detection: Hybrid ML vs. Zero-Shot LLM
+# Predatory Journal Detection: Hybrid ML vs Zero-Shot LLM
 
-Code and data for the paper **"Research Ethics and Integrity in the Age of AI: The Risks of Relying on General-Purpose Language Models to Identify Predatory Journals"** (under revision at *Humanities and Social Sciences Communications*).
+Code and data for the paper **"Research Ethics and Integrity in the Age of AI: The Risks of Relying on General-Purpose Language Models to Identify Predatory Journals"**
 
 This repository contains the full dataset, trained features, model outputs, and evaluation code needed to reproduce every table and figure in the paper.
 
@@ -122,18 +122,3 @@ Full pipeline (scraping → features → models) takes ~4–6 hours on Colab wit
 - **Scope is STEM only**; patterns in humanities / social sciences may differ.
 - **DistilBERT is frozen, not fine-tuned** (compute budget constraint). A fine-tuned encoder might reach higher absolute F1, but we expect the hybrid-vs-LLM comparison to persist.
 
-## Citation
-
-If you use this repository, please cite:
-
-```
-[Citation will be filled in after acceptance]
-```
-
-## License
-
-Code: MIT License. Data derived from public DOAJ and Beallslist.net lists; redistribution complies with their respective terms of use.
-
-## Contact
-
-For questions, email [correspondence email in paper].
